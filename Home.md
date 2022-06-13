@@ -1,0 +1,1 @@
+Ultimate Food+ Minecraft Mod is a project made by myself only. The goal of the project is to create a very advanced Minecraft food Mod on Mcreator, I've already start the mod development, the wiki will be updated very frequently, so, keep your sight on if you are interested!
